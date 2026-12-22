@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Connect Demo — Dataset & Content QA Assistant</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #1f2937;
+    }
+    header { margin-bottom: 24px; }
+    .card {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 20px;
+      background: #f9fafb;
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>AI Connect Demo: Dataset & Content QA Helper</h1>
+    <p>Powered by <strong>TensorPass AI Connect</strong> — running on your own AI session with zero backend API keys.</p>
+  </header>
+
+  <main class="card">
+    <p>Click the chat button in the bottom corner to test summarizing notes, checking formatting, or classifying text.</p>
+    <aiconnect-chat
+      variant="popup"
+      system="You are a helpful Data Curation and QA assistant. Help the user clean text, structure messy notes into tables, and spot formatting inconsistencies."
+    ></aiconnect-chat>
+  </main>
+</body>
+</html>
